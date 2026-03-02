@@ -1,0 +1,2 @@
+row,participation_type,first_name,last_name,gender,email,mobile,whatsapp_number,accomp_no,organization,organization_type,designation,gate_id,gate_session_id,error
+2,delegate,Asha,Kumar,female,as111ha@example.com,"+91 9876542210","+91 9876542211",0,"Example Org",government,Manager,11,13,"Gate session does not belong to the selected gate."

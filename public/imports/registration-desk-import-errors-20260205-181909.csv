@@ -1,0 +1,2 @@
+row,participation_type,first_name,last_name,gender,email,mobile,whatsapp_number,accomp_no,organization,organization_type,designation,venue,session,error
+2,delegate,Asha,Kumar,female,as111ha@example.com,"+91 9876542210","+91 9876542211",0,"Example Org",government,Manager,"Hyatt Regency (H2)","Inclusive Development","Gate session does not belong to the selected gate."

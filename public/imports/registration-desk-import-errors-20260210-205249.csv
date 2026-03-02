@@ -1,0 +1,10 @@
+row,first_name,last_name,gender,email,mobile,whatsapp_number,accomp_no,organization,organization_type,designation,error
+10,Sakeer,"M A",male,sakeer.duk.ac.in,9446363916,9446363916,,"Digital University Kerala",academia,"Research Scientist","Email must be a valid email address."
+31,Vivek,A,male,vivekanandan369gmail.com,9074376604,9074376604,,"Motor Vehicles Department",government,"LD Clerk","Email must be a valid email address."
+41,Surya,"S S",female,"suryaharipraseed@gmail. com",9495530414,9495530414,,"Akshaya State Project",others,"Finance Officer","Email must be a valid email address."
+3,Sajina,Sathar,female,sajinasathardwwo@gmail.com,9946865856,9946865856,,"Local Self Government Department",government,"Assistant Director and State Technical Officer (IT)","Mobile already exists."
+4,"S SANOB",KAS,male,ssanobkas@gmail.com,9895174293,9895174293,,"Kerala State IT Mission",government,"Head Innovation and Research","Mobile already exists."
+17,Abdul,"Basheer PK",male,bash22000@gmail.com,9447885530,9447885530,,"Information Kerala Mission",government,"Core Team Member K Smart, Domain expert Sulekha 2.0","Mobile already exists."
+20,Rejeetha,R,female,rejeethabimal@gmail.com,9446300767,9446300767,,"Department of Dairy Development",government,"Deputy Director eGovernance and IT","Mobile already exists."
+27,Dhanasree,"S V",female,dhanasreesv@gmail.com,9188340326,9188340326,,"Kerala State IT Mission",government,"Software Developer","Mobile already exists."
+39,Aswathy,"T U",female,aswathyt.ksitm@kerala.gov.in,9946069136,9946069136,,"Kerala State IT Mission",government,AMC,"Mobile already exists."

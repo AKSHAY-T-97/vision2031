@@ -1,0 +1,2 @@
+row,participation_type,first_name,last_name,gender,email,mobile,whatsapp_number,organization,organization_type,designation,gate_id,gate_session_id,error
+2,speaker,Asha,Kumar,female,asha@example.com,"+91 8888888888","+91 9866776656","Example Org",industry,Manager,12,8,"Email already exists."
